@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Containers>
+  <Plugin>True</Plugin>
+  <PluginURL>https://github.com/kaedinger/unbox/releases/latest/download/unbox.plg</PluginURL>
+  <PluginAuthor>kaedinger</PluginAuthor>
+  <Beta>False</Beta>
+  <Category>Tools:Productivity</Category>
+  <Name>Unbox</Name>
+  <Description>
+    Runs Claude Code in containers on your Unraid server, where it works unattended and without permission prompts, while your LAN and your server stay out of its reach. Creates and manages any number of these sandboxes and, when a task needs it, gives a single sandbox root access to the server - with every action approved in Remote Control.
+  </Description>
+  <Support>https://forums.unraid.net/topic/201489-plugin-unbox-a-sandboxed-claude-code-for-unraid/</Support>
+  <Icon>https://raw.githubusercontent.com/kaedinger/unbox/main/images/icon.png</Icon>
+  <ExtraSearchTerms>claude claude code anthropic ai agent coding sandbox unbox-sandbox remote control firewall</ExtraSearchTerms>
+  <CA>AddOn</CA>
+  <Repo>https://github.com/kaedinger/unbox</Repo>
+  <MinVer>7.2.0</MinVer>
+  <Requires>A Claude subscription: Remote Control needs a claude.ai login, an API key isn't enough.</Requires>
+  <Overview>
+    Each sandbox is a container from the unbox-sandbox image. On every start, it firewalls itself against the LAN (the internet stays open, plus the exceptions you list), drops the capability to change those rules, and starts Claude Code as an unprivileged user, in bypass mode, with Remote Control. There's no root and no sudo inside. Unbox creates every sandbox from a Docker template, so it's a normal container on the Docker tab too.
+
+  Features:
+  - Several sandboxes, each with its own name (also its Remote Control name), memory and CPU limits, LAN exceptions and folders
+  - Semi-Automatically install Claude: a terminal window for the first start (install, log in, accept the bypass warning)
+  - Open Remote Control and Open terminal per sandbox
+  - Warnings when Claude waits for an answer in its terminal or Remote Control isn't connected, with Restart RC
+  - Host access per sandbox: root SSH to the server only while switched on, with every action approved in Remote Control
+  - Edit: memory and CPUs change live
+  - Continues the last conversation after restarts (optional)
+  - Safe removal: data is only deleted on request
+  - Stable and beta channel
+  </Overview>
+  <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox/main/images/scr_main.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox/main/images/scr_details.png</Screenshot>
+</Containers>
