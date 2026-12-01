@@ -9,7 +9,11 @@
   <Description>
     Rudimentary hotfile tiering for Unraid. Promotes hot files from the array to cache/NVMe, cold ones are left to Unraid's mover. Shows which program, container, VM or SMB client spun up each disk. Never spins up a data disk itself.
   </Description>
+  <Project>https://github.com/kaedinger/unspin</Project>
+  <ReadMe>https://github.com/kaedinger/unspin#readme</ReadMe>
   <Support>https://forums.unraid.net/topic/198091-plugin-unspin-rudimentary-hot-file-tiering-for-unraid/</Support>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=ASP53VDRXMDYE</DonateLink>
+  <DonateText>If you appreciate my work please consider donating.</DonateText>
   <Icon>https://raw.githubusercontent.com/kaedinger/unspin/main/images/icon.png</Icon>
   <ExtraSearchTerms>hotfile tiering spin up spindown wake disk</ExtraSearchTerms>
   <CA>AddOn</CA>

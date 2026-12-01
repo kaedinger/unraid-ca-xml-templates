@@ -10,6 +10,10 @@
     Runs Claude Code in containers on your Unraid server, where it works unattended and without permission prompts, while your LAN and your server stay out of its reach. Creates and manages any number of these sandboxes and, when a task needs it, gives a single sandbox root access to the server - with every action approved in Remote Control.
   </Description>
   <Support>https://forums.unraid.net/topic/201489-plugin-unbox-a-sandboxed-claude-code-for-unraid/</Support>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=D6BD4J5QKM79U</DonateLink>
+  <DonateText>If you appreciate my work please consider donating.</DonateText>
+  <Project>https://github.com/kaedinger/unbox</Project>
+  <ReadMe>https://github.com/kaedinger/unbox#readme</ReadMe>
   <Icon>https://raw.githubusercontent.com/kaedinger/unbox/main/images/icon.png</Icon>
   <ExtraSearchTerms>claude claude code anthropic ai agent coding sandbox unbox-sandbox remote control firewall</ExtraSearchTerms>
   <CA>AddOn</CA>

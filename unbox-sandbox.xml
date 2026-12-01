@@ -7,7 +7,10 @@
   <Privileged>false</Privileged>
   <Shell>bash</Shell>
   <Support>https://forums.unraid.net/topic/201453-support-kaedinger-unbox-sandbox-claude-code-unattended/</Support>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=D6BD4J5QKM79U</DonateLink>
+  <DonateText>If you appreciate my work please consider donating.</DonateText>
   <Project>https://github.com/kaedinger/unbox-sandbox</Project>
+  <ReadMe>https://github.com/kaedinger/unbox-sandbox#readme</ReadMe>
   <Category>Tools: Productivity:</Category>
   <Overview>Claude Code in a sandbox, for unattended work without permission prompts. On every start, the container firewalls itself against the LAN (the internet stays open, plus explicit exceptions), drops the capability to change those rules, and only then starts Claude as an unprivileged user, in bypass mode, with Remote Control. No root, no sudo inside.&#xD;
 &#xD;
@@ -18,6 +21,8 @@ Claude Code is installed once from the container's console after the first start
   <Requires>A Claude subscription: Remote Control needs a claude.ai login, an API key isn't enough.</Requires>
   <TemplateURL>https://raw.githubusercontent.com/kaedinger/unraid-ca-xml-templates/main/unbox-sandbox.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/unraid/icon-1024.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/scr_terminal.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/scr_claude.png</Screenshot>
   <ExtraParams>--cap-add=NET_ADMIN --hostname=unbox-sandbox --memory=6g --cpus=4 --pids-limit=4096</ExtraParams>
   <Config Name="Workspace" Target="/workspace" Default="/mnt/user/unbox/unbox-sandbox/workspace" Mode="rw" Description="Projects Claude works on" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/unbox/unbox-sandbox/workspace</Config>
   <Config Name="Home" Target="/home/claude" Default="/mnt/user/unbox/unbox-sandbox/home" Mode="rw" Description="Claude Code, its login, settings, memory and conversations" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/unbox/unbox-sandbox/home</Config>

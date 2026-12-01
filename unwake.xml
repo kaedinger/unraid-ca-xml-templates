@@ -9,7 +9,11 @@
   <Description>
     Keeps the directory trees of your user shares in RAM, so folder listings, name lookups and attribute reads don't wake sleeping disks - not even after a backup or a big copy pushed everything else out of memory. Replaces Dynamix Cache Directories.
   </Description>
+  <Project>https://github.com/kaedinger/unwake</Project>
+  <ReadMe>https://github.com/kaedinger/unwake#readme</ReadMe>
   <Support>https://forums.unraid.net/topic/201382-plugin-unwake-directory-caching-for-unraid-user-shares/</Support>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=ZAR7SALQJDUNW</DonateLink>
+  <DonateText>If you appreciate my work please consider donating.</DonateText>
   <Icon>https://raw.githubusercontent.com/kaedinger/unwake/main/images/icon.png</Icon>
   <ExtraSearchTerms>cache directories folder caching spin up spindown wake disk smb browse</ExtraSearchTerms>
   <CA>AddOn</CA>
