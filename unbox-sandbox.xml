@@ -17,7 +17,11 @@
 Claude Code in a sandbox, for unattended work without permission prompts. On every start, the container firewalls itself against the LAN (the internet stays open, plus explicit exceptions), drops the capability to change those rules, and only then starts Claude as an unprivileged user, in bypass mode, with Remote Control. No root, no sudo inside.&#xD;
 &#xD;
 Claude Code is installed once from the container's console after the first start; the README has the three commands. For more than one sandbox, give each its own Name, the same --hostname in Extra Parameters (also its Remote Control name) and its own folders.</Overview>
-  <Changes>### 2026.12.01.66442&#xD;
+  <Changes>### 2026.12.02.43096&#xD;
+- feat: Claude always continues the correct conversation (after a restart, /resume or /clear), avoiding the current bug in Claude Code&#xD;
+- feat: Unbox's conversation switch (restarts Claude in the chosen conversation, so Remote Control follows)&#xD;
+&#xD;
+### 2026.12.01.66442&#xD;
 - fix: host access finds the server's SSH port again (Unraid 7.4's sshd prints "Port" capitalized)&#xD;
 &#xD;
 ### 2026.11.30.47014&#xD;
