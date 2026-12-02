@@ -25,7 +25,7 @@ Claude Code is installed once from the container's console after the first start
 - fix: Unraid's Docker tab shows the image's version and offers updates again (Docker instead of OCI image format)</Changes>
   <Requires>A Claude subscription: Remote Control needs a claude.ai login, an API key isn't enough.</Requires>
   <TemplateURL>https://raw.githubusercontent.com/kaedinger/unraid-ca-xml-templates/main/unbox-sandbox.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/unraid/icon-1024.png</Icon>
+  <Icon>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/icon.png</Icon>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/scr_unbox.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/scr_terminal.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox-sandbox/main/images/scr_claude.png</Screenshot>
