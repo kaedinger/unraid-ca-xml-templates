@@ -28,7 +28,7 @@
   - Semi-Automatically install Claude: a terminal window for the first start (install, log in, accept the bypass warning)
   - Open Remote Control and Open terminal per sandbox
   - Warnings when Claude waits for an answer in its terminal or Remote Control isn't connected, with Restart RC
-  - Host access per sandbox: root SSH to the server only while switched on, with every action approved in Remote Control
+  - Host access per sandbox: root SSH to the server only while switched on, with every action approved in Remote Control. The switch runs a script from the plugin as root on the host
   - Edit: memory and CPUs change live
   - Continues the last conversation after restarts (optional)
   - Safe removal: data is only deleted on request
