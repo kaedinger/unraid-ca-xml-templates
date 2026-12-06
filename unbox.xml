@@ -27,6 +27,8 @@
   - Several sandboxes, each with its own name (also its Remote Control name), memory and CPU limits, LAN exceptions and folders
   - Semi-Automatically install Claude: a terminal window for the first start (install, log in, accept the bypass warning)
   - Open Remote Control and Open terminal per sandbox
+  - Conversation switch: a list per sandbox; choose a conversation and Claude restarts in it, so Remote Control follows
+  - Update all sandboxes to the newest image
   - Warnings when Claude waits for an answer in its terminal or Remote Control isn't connected, with Restart RC
   - Host access per sandbox: root SSH to the server only while switched on, with every action approved in Remote Control. The switch runs a script from the plugin as root on the host
   - Edit: memory and CPUs change live
