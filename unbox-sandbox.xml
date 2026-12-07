@@ -11,7 +11,7 @@
   <DonateText>If you appreciate my work please consider donating.</DonateText>
   <Project>https://github.com/kaedinger/unbox-sandbox</Project>
   <ReadMe>https://github.com/kaedinger/unbox-sandbox#readme</ReadMe>
-  <Category>Tools: Productivity:</Category>
+  <Category>AI: Tools:Utilities Productivity:</Category>
   <Overview>You don't need to install this container yourself: the Unbox plugin creates and manages these sandboxes for you. Get it from Apps, or at https://github.com/kaedinger/unbox.&#xD;
 &#xD;
 Claude Code in a sandbox, for unattended work without permission prompts. On every start, the container firewalls itself against the LAN (the internet stays open, plus explicit exceptions), drops the capability to change those rules, and only then starts Claude as an unprivileged user, in bypass mode, with Remote Control. No root, no sudo inside.&#xD;

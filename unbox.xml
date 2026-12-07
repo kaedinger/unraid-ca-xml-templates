@@ -4,7 +4,7 @@
   <PluginURL>https://github.com/kaedinger/unbox/releases/latest/download/unbox.plg</PluginURL>
   <PluginAuthor>kaedinger</PluginAuthor>
   <Beta>False</Beta>
-  <Category>Tools:Productivity</Category>
+  <Category>AI: Tools:Utilities Productivity:</Category>
   <Name>Unbox</Name>
   <Description>
     Runs Claude Code in containers on your Unraid server, where it works unattended and without permission prompts, while your LAN and your server stay out of its reach. Creates and manages any number of these sandboxes and, when a task needs it, gives a single sandbox root access to the server - with every action approved in Remote Control.
