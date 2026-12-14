@@ -17,7 +17,14 @@
 Claude Code in a sandbox, for unattended work without permission prompts. On every start, the container firewalls itself against the LAN (the internet stays open, plus explicit exceptions), drops the capability to change those rules, and only then starts Claude as an unprivileged user, in bypass mode, with Remote Control. No root, no sudo inside.&#xD;
 &#xD;
 Claude Code is installed once from the container's console after the first start; the README has the three commands. For more than one sandbox, give each its own Name, the same --hostname in Extra Parameters (also its Remote Control name) and its own folders.</Overview>
-  <Changes>### 2026.12.08.36660&#xD;
+  <Changes>### NEXT&#xD;
+- feat: backups are named by sandbox (hostname): NAME-home-DATE.tar.gz, and NAME-workspace-DATE.tar.gz&#xD;
+- feat: SANDBOX_BACKUP_SECRETS=yes: the home archive holds the whole home, secrets included (Claude's login, credentials, etc.), except the tools in ~/.local, caches and plugin downloads&#xD;
+- feat: SANDBOX_BACKUP_WORKSPACE=yes: a daily archive of /workspace, without dependencies, build output and caches&#xD;
+- feat: SANDBOX_BACKUP_KEEP: how many archives of each kind are kept (default 7)&#xD;
+- feat: the archives also hold files only the sandbox's user can read&#xD;
+&#xD;
+### 2026.12.08.36660&#xD;
 - fix: while host access is on, permission rules, hooks and MCP servers come only from the managed settings (Thanks Carl/@cb53359)&#xD;
 - feat: SANDBOX_HOST_ACCESS_SETTINGS=all keeps Claude's user and project settings in effect during host access&#xD;
 &#xD;
