@@ -35,6 +35,11 @@
   - Continues the last conversation after restarts (optional)
   - Safe removal: data is only deleted on request
   - Stable and beta channel
+
+  New in beta:
+  - Host access through Unbox Customs: Claude declares commands and files for the server, and you approve or refuse each one in the Customs window. Only approved ones run, as root, without a shell; file changes show as a diff. The sandbox's firewall stays closed and Claude stays in bypass mode
+  - Custom commands with checked parameters, written in an extensive editor with help on every key, shared by all sandboxes or limited to some; approval for good, batches and notifications
+
   </Overview>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox/main/images/scr_main.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox/main/images/scr_details.png</Screenshot>
