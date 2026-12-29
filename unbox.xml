@@ -26,20 +26,18 @@
   Features:
   - Several sandboxes, each with its own name (also its Remote Control name), memory and CPU limits, LAN exceptions and folders
   - Semi-Automatically install Claude: a terminal window for the first start (install, log in, accept the bypass warning)
-  - Open Remote Control and Open terminal per sandbox
-  - Conversation switch: a list per sandbox; choose a conversation and Claude restarts in it, so Remote Control follows
-  - Update all sandboxes to the newest image
-  - Warnings when Claude waits for an answer in its terminal or Remote Control isn't connected, with Restart RC
-  - Host access per sandbox: root SSH to the server only while switched on, with every action approved in Remote Control. The switch runs a script from the plugin as root on the host
-  - Restart to apply update: Claude restarts in the same conversation when its rules changed
-  - Edit: memory and CPUs change live
-  - Continues the last conversation after restarts (optional)
-  - Safe removal: data is only deleted on request
-  - Stable and beta channel
-
-  New in beta:
+  - Terminal and Remote Control per sandbox
   - Host access through Unbox Customs: Claude declares commands and files for the server, and you approve or refuse each one in the Customs window. Only approved ones run, as root, without a shell; file changes show as a diff. The sandbox's firewall stays closed and Claude stays in bypass mode
   - Custom commands with checked parameters, written in an extensive editor with help on every key, shared by all sandboxes or limited to some; approval for good, batches and notifications
+  - Conversation switch: a list per sandbox; choose a conversation and Claude restarts in it, so Remote Control follows
+  - Update all sandboxes to the newest image
+  - Warnings when Claude waits for an answer in its terminal, Remote Control isn't connected (with Restart RC), or Claude is logged out (with Log in on the Unbox page)
+  - Restart to apply update: Claude restarts in the same conversation when its rules changed or Claude Code was updated
+  - Edit: memory and CPUs change live
+  - Continues the last conversation after restarts (optional)
+  - Daily backups per sandbox, optionally with secrets and the workspace
+  - Safe removal: data is only deleted on request
+  - Stable and beta channel
 
   </Overview>
   <Screenshot>https://raw.githubusercontent.com/kaedinger/unbox/main/images/scr_main.png</Screenshot>
