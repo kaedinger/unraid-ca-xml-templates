@@ -14,7 +14,20 @@
 
 ---
 
-Four apps for Unraid. Two keep sleeping disks asleep, two let Claude Code work on the server without letting it loose.
+Five apps for Unraid. One keeps the boot stick safe, two keep sleeping disks asleep, two let Claude Code work on the server without letting it loose.
+
+## Keeping the boot stick safe
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kaedinger/unflash"><img src="https://raw.githubusercontent.com/kaedinger/unflash/main/images/header.png" alt="Unflash" /></a>
+      <p><b><a href="https://github.com/kaedinger/unflash">Unflash</a></b> checks the boot stick for silent damage - a file that changed while its date stayed the same - and keeps verified backups of it, on this server and on other computers. Damage comes as an alert the hour it happens, with a backup from before it at hand.</p>
+      <p><a href="https://forums.unraid.net/topic/201788-plugin-unflash-boot-stick-safety-for-unraid/">Support</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ## Keeping disks asleep
 
@@ -56,4 +69,4 @@ In Community Applications, search for the app's name and click Install.
 
 ## Thank you!
 
-If one of these saves you some spin-ups or some time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/kaedinger).
+If one of these saves you some spin-ups, hours recreating your system because of a failed boot stick or just some time by letting you work more efficiently, you can [buy me a coffee on Ko-fi](https://ko-fi.com/kaedinger).

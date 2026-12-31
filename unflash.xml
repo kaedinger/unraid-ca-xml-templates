@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Containers>
+  <Plugin>True</Plugin>
+  <PluginURL>https://github.com/kaedinger/unflash/releases/latest/download/unflash.plg</PluginURL>
+  <PluginAuthor>kaedinger</PluginAuthor>
+  <Beta>False</Beta>
+  <Category>Backup: Tools:System</Category>
+  <Name>Unflash</Name>
+  <Description>
+    Checks the Unraid boot stick for silent damage - a file that changed while its date stayed the same - and keeps verified backups of it, on this server and on other computers over SMB, WebDAV or SFTP. Damage comes as an Unraid alert the hour it happens, with a backup from before it at hand.
+  </Description>
+  <Project>https://github.com/kaedinger/unflash</Project>
+  <ReadMe>https://github.com/kaedinger/unflash#readme</ReadMe>
+  <Support>https://forums.unraid.net/topic/201788-plugin-unflash-boot-stick-safety-for-unraid/</Support>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=RXSB6F6YAR9T6</DonateLink>
+  <DonateText>If you appreciate my work please consider donating.</DonateText>
+  <Icon>https://raw.githubusercontent.com/kaedinger/unflash/main/images/icon.png</Icon>
+  <ExtraSearchTerms>flash usb boot stick drive backup check corruption damage restore sha256 rclone</ExtraSearchTerms>
+  <CA>AddOn</CA>
+  <Repo>https://github.com/kaedinger/unflash</Repo>
+  <MinVer>7.2.0</MinVer>
+  <Overview>
+    Unflash reads every file of the boot stick from the stick itself, past Linux's memory, and compares it with the last good state, the bz* files with their .sha256 and plugin packages with their .plg. A file whose content changed while its date stayed the same was changed by the stick, not by a program: the stick is failing. Backups are made only from a checked stick, read back after writing and verified again on a schedule.
+
+  Features:
+  - Finds silent damage: quick check hourly, full check daily, after each boot and with every backup
+  - Warns early: stick errors in the kernel log, a read-only stick, a stick that gets much slower
+  - Backups to shares and pools on this server, SMB, WebDAV, SFTP or any rclone remote, each with its own schedule
+  - Encrypted by default off the server; downloads come decrypted, ready for the Unraid USB Creator
+  - Restore from the page: a damaged file from a backup or the official Unraid release, the newest backup for a new stick
+  - Optional backups after changes, missed backups noticed and notified
+  - Its own data kept twice on the stick, each copy with its own checksum
+  </Overview>
+  <Screenshot>https://raw.githubusercontent.com/kaedinger/unflash/main/images/scr_main.png</Screenshot>
+</Containers>
